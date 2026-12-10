@@ -1,0 +1,15 @@
+C:\Users\Nitro V14 AI\Lab05\bin\Debug\net8.0\Lab05.exe
+C:\Users\Nitro V14 AI\Lab05\bin\Debug\net8.0\Lab05.deps.json
+C:\Users\Nitro V14 AI\Lab05\bin\Debug\net8.0\Lab05.runtimeconfig.json
+C:\Users\Nitro V14 AI\Lab05\bin\Debug\net8.0\Lab05.dll
+C:\Users\Nitro V14 AI\Lab05\bin\Debug\net8.0\Lab05.pdb
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.AssemblyInfoInputs.cache
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.AssemblyInfo.cs
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.csproj.CoreCompileInputs.cache
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.dll
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\refint\Lab05.dll
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.pdb
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.genruntimeconfig.cache
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\ref\Lab05.dll
+C:\Users\Nitro V14 AI\Lab05\obj\Debug\net8.0\Lab05.csproj.Up2Date
